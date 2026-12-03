@@ -45,9 +45,17 @@ Das Repository startet mit Aufgabenstellung, Planung und Dokumentationsstruktur.
 └── ROADMAP.md
 ```
 
-## Lokale Entwicklung
+## Lokale Entwicklung und Formatierung
 
-Die Angular-Anwendung und gegebenenfalls das Go-Backend werden in den jeweiligen Projektordnern eingerichtet. Konkrete Voraussetzungen sowie Installations-, Start- und Testbefehle werden ergänzt, sobald die Implementierung und Toolchain festgelegt sind.
+Prettier ist als lokale Entwicklungsabhängigkeit installiert und formatiert unterstützte Projektdateien. Voraussetzung ist eine installierte Node.js-/npm-Version.
+
+```powershell
+npm install
+npm run format       # Unterstützte Dateien formatieren
+npm run format:check # Formatierung prüfen, ohne Dateien zu ändern
+```
+
+Die Angular-Anwendung und gegebenenfalls das Go-Backend werden in den jeweiligen Projektordnern eingerichtet. Konkrete Start- und Testbefehle werden ergänzt, sobald die Implementierung und Toolchain festgelegt sind.
 
 ## Qualitätssicherung und Abgabe
 

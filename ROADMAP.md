@@ -51,10 +51,10 @@ Die Umsetzung erfolgt gemäß Projektaufgabe. Die Implementierung startet nach F
 
 ## Nachweise
 
-| Meilenstein | Ergebnis/Nachweis |
-|---|---|
-| M1 – Grundlagen | Freigegebenes Pflichtenheft, Projektgerüst und Fahrzeugannahme |
-| M2 – Waschbetrieb | Programme, Stationen und Takt-Simulation |
-| M3 – Verwaltung | Kundenstamm, Rabatte und Störungsbehandlung |
-| M4 – Betriebsauswertung | Undo/Verlauf und Statistiken |
-| M5 – Abschluss | Tests, Dokumentation, KI-Protokoll und Demo |
+| Meilenstein             | Ergebnis/Nachweis                                              |
+| ----------------------- | -------------------------------------------------------------- |
+| M1 – Grundlagen         | Freigegebenes Pflichtenheft, Projektgerüst und Fahrzeugannahme |
+| M2 – Waschbetrieb       | Programme, Stationen und Takt-Simulation                       |
+| M3 – Verwaltung         | Kundenstamm, Rabatte und Störungsbehandlung                    |
+| M4 – Betriebsauswertung | Undo/Verlauf und Statistiken                                   |
+| M5 – Abschluss          | Tests, Dokumentation, KI-Protokoll und Demo                    |

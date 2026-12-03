@@ -23,6 +23,7 @@ Diese Regeln gelten für Änderungen im gesamten Repository. Lies vor einer Änd
 ## Code und Tests
 
 - Folge der Formatierung, Benennung und Projektstruktur, die durch die Angular-Toolchain und vorhandene Dateien vorgegeben wird.
+- Verwende Prettier für unterstützte Dateien. Prüfe Formatierungsänderungen mit `npm run format:check`; formatiere bei Bedarf mit `npm run format`.
 - Halte Komponenten und Services fokussiert. Verwende sprechende Namen und übernimm bestehende Projektmuster.
 - Ergänze oder aktualisiere Tests für geändertes Verhalten. Prüfe insbesondere die Muss-Anforderungen und das Abnahmeszenario aus der Projektaufgabe.
 - Führe die passenden verfügbaren Tests, Linter und Builds aus. Behaupte keine erfolgreiche Prüfung, wenn sie nicht ausgeführt wurde; nenne blockierende Voraussetzungen ausdrücklich.

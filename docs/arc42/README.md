@@ -61,12 +61,12 @@ Noch auszuarbeiten: Validierung und Fehlerbehandlung, Zustandsmodell, Datenhaltu
 
 ## 9. Architekturentscheidungen
 
-| Entscheidung | Status | Begründung/Nachweis |
-|---|---|---|
-| Angular und TypeScript für das Frontend | Festgelegt | Vorgabe der Projektverantwortlichen |
-| Go für ein mögliches Backend | Bedingt | Einsatz nur, falls ein Backend benötigt wird |
-| arc42 als Gliederung der Architekturdokumentation | Festgelegt | Vorgabe der Projektverantwortlichen |
-| Persistenz und Backend-Schnittstelle | Offen | Nach Analyse der Muss- und Kann-Anforderungen entscheiden |
+| Entscheidung                                      | Status     | Begründung/Nachweis                                       |
+| ------------------------------------------------- | ---------- | --------------------------------------------------------- |
+| Angular und TypeScript für das Frontend           | Festgelegt | Vorgabe der Projektverantwortlichen                       |
+| Go für ein mögliches Backend                      | Bedingt    | Einsatz nur, falls ein Backend benötigt wird              |
+| arc42 als Gliederung der Architekturdokumentation | Festgelegt | Vorgabe der Projektverantwortlichen                       |
+| Persistenz und Backend-Schnittstelle              | Offen      | Nach Analyse der Muss- und Kann-Anforderungen entscheiden |
 
 ## 10. Qualitätsanforderungen
 
@@ -74,17 +74,17 @@ Die konkreten, messbaren Qualitätsanforderungen stehen im Pflichtenheft. Die Te
 
 ## 11. Risiken und technische Schulden
 
-| Risiko | Umgang |
-|---|---|
-| Umfang überschreitet 8–12 Stunden | Muss-Umfang priorisieren, Kann-Anforderungen nur nach Zeitbudget umsetzen |
-| Backend erzeugt unnötigen Zusatzaufwand | Backendentscheidung anhand konkreter Anforderungen treffen |
-| Unklare Randfälle bei Störung, Priorität oder Undo | Annahmen im Pflichtenheft festhalten und durch Tests absichern |
+| Risiko                                             | Umgang                                                                    |
+| -------------------------------------------------- | ------------------------------------------------------------------------- |
+| Umfang überschreitet 8–12 Stunden                  | Muss-Umfang priorisieren, Kann-Anforderungen nur nach Zeitbudget umsetzen |
+| Backend erzeugt unnötigen Zusatzaufwand            | Backendentscheidung anhand konkreter Anforderungen treffen                |
+| Unklare Randfälle bei Störung, Priorität oder Undo | Annahmen im Pflichtenheft festhalten und durch Tests absichern            |
 
 ## 12. Glossar
 
-| Begriff | Bedeutung |
-|---|---|
-| Takt | Ein Simulationsschritt, in dem Fahrzeuge zur nächsten Station vorrücken können |
-| Station | Bearbeitungsschritt der Waschstraße, z. B. Vorwäsche oder Trocknung |
-| FIFO | First In, First Out: zuerst aufgenommenes Fahrzeug wird zuerst bedient |
-| Undo | Rücknahme der zuletzt ausgeführten unterstützten Bedienaktion |
+| Begriff | Bedeutung                                                                      |
+| ------- | ------------------------------------------------------------------------------ |
+| Takt    | Ein Simulationsschritt, in dem Fahrzeuge zur nächsten Station vorrücken können |
+| Station | Bearbeitungsschritt der Waschstraße, z. B. Vorwäsche oder Trocknung            |
+| FIFO    | First In, First Out: zuerst aufgenommenes Fahrzeug wird zuerst bedient         |
+| Undo    | Rücknahme der zuletzt ausgeführten unterstützten Bedienaktion                  |
