@@ -1,0 +1,13 @@
+{
+  "name": "projektarbeit-waschstrasse",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Entwicklungswerkzeuge für das Waschstraßen-Projekt",
+  "scripts": {
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "prettier": "^3.10.2"
+  }
+}
