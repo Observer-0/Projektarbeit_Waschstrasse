@@ -40,6 +40,8 @@ Noch festzulegen: lokale Ausführung oder getrennte Frontend-/Backend-Kommunikat
 
 - Angular-/TypeScript-Oberfläche für die Bedienung.
 - Fachlogik und Simulationsverantwortlichkeiten werden vor der Implementierung abgegrenzt.
+- Fahrzeugfluss, Blocking und Warteschlangenkennzahlen werden als eigenständige, testbare mathematische Funktionen modelliert; Herleitung und Grenzen stehen im [Formelmodell](../Architektur/Formelmodell.md).
+- Die Relativitätsmetrik und Stau-Feldgleichung sind didaktische Analogien und bleiben von der betrieblichen Steuerung ausgeschlossen.
 - Ein Go-Backend wird nur eingerichtet, wenn es durch Anforderungen wie getrennte Verantwortlichkeiten, Persistenz oder eine eigenständige API begründet ist.
 - Datenstrukturen werden passend zu den fachlichen Aufgaben gewählt und im Pflichtenheft begründet.
 
@@ -66,6 +68,7 @@ Noch auszuarbeiten: Validierung und Fehlerbehandlung, Zustandsmodell, Datenhaltu
 | Angular und TypeScript für das Frontend           | Festgelegt | Vorgabe der Projektverantwortlichen                       |
 | Go für ein mögliches Backend                      | Bedingt    | Einsatz nur, falls ein Backend benötigt wird              |
 | arc42 als Gliederung der Architekturdokumentation | Festgelegt | Vorgabe der Projektverantwortlichen                       |
+| Mathematische Rechenfunktionen in TypeScript      | Festgelegt | Frameworkunabhängig und über Unit-Tests prüfbar           |
 | Persistenz und Backend-Schnittstelle              | Offen      | Nach Analyse der Muss- und Kann-Anforderungen entscheiden |
 
 ## 10. Qualitätsanforderungen

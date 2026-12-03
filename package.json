@@ -5,9 +5,13 @@
   "description": "Entwicklungswerkzeuge für das Waschstraßen-Projekt",
   "scripts": {
     "format": "prettier --write .",
-    "format:check": "prettier --check ."
+    "format:check": "prettier --check .",
+    "test:math": "vitest run frontend/src/app/core/mathematik/waschstrasse-formeln.spec.ts",
+    "typecheck:math": "tsc --noEmit --strict --target ES2022 --module ESNext --moduleResolution Bundler frontend/src/app/core/mathematik/waschstrasse-formeln.ts"
   },
   "devDependencies": {
-    "prettier": "^3.10.2"
+    "prettier": "^3.10.2",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
   }
 }

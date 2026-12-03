@@ -7,12 +7,13 @@ Die Umsetzung erfolgt gemäß Projektaufgabe. Die Implementierung startet nach F
 - [x] Repository mit aussagekräftigem Namen anlegen und Sichtbarkeit auf öffentlich setzen.
 - [x] README, Projektaufgabe und Ordnerstruktur prüfen und vervollständigen.
 - [x] Pflichtenheft ausfüllen: Ziele, Abgrenzung, Annahmen und Technologieentscheidung.
-- [ ] Alle Muss-Anforderungen mit eindeutigen, prüfbaren IDs beschreiben.
-- [ ] Mindestens vier Datenstrukturen begründen; mindestens eine davon selbst implementieren.
-- [ ] Mindestens zehn Testfälle dokumentieren und alle Schritte des vorgegebenen Szenarios abdecken.
-- [ ] Architektur- und Zustandsdiagramm ergänzen.
-- [ ] Zeitplan und Risiken vervollständigen.
-- [ ] Dateien committen, Repository-Link teilen und Freigabe des Pflichtenhefts einholen.
+- [x] Alle Muss-Anforderungen mit eindeutigen, prüfbaren IDs beschreiben.
+- [x] Mindestens vier Datenstrukturen begründen; mindestens eine davon selbst implementieren.
+- [x] Mindestens zehn Testfälle dokumentieren und alle Schritte des vorgegebenen Szenarios abdecken.
+- [x] Architektur- und Zustandsdiagramm ergänzen.
+- [x] Zeitplan und Risiken vervollständigen.
+- [x] Pflichtenheft und zugehörige Änderungen auf `main` committen und pushen.
+- [ ] Repository-Link an die Lehrkraft teilen und Freigabe des Pflichtenhefts einholen.
 
 ## Phase 2 – Architektur und Umsetzung (8–12 Stunden nach Freigabe)
 

@@ -19,12 +19,13 @@ Die Simulation bildet zunächst keine echte Hardwareanbindung ab. Die vollständ
 - **Frontend:** Angular und TypeScript für die Bedienoberfläche.
 - **Backend:** Go, falls die fachlichen Anforderungen eine separate Backend-Komponente benötigen. Ob ein Backend erforderlich ist und welche Verantwortlichkeiten es übernimmt, wird während der Architektur- und Anforderungsanalyse entschieden.
 - **Architekturdokumentation:** orientiert sich am arc42-Template und liegt unter [`docs/arc42/`](docs/arc42/README.md).
+- **Mathematisches Modell:** Lösungsansatz, Formeln und UML-Skizze stehen unter [`docs/Architektur/`](docs/Architektur/README.md); die Rechenfunktionen sind als testbare TypeScript-Logik umgesetzt.
 - **AI-Tools:** werden bewusst zur Unterstützung bei Recherche, Entwurf, Implementierung und/oder Tests eingesetzt. Die Nutzung und eigene Überprüfung werden im [KI-Protokoll](docs/KI-Protokoll/) dokumentiert.
 - **Arbeitsregeln für AI-Coding-Agents:** stehen in [`AGENTS.md`](AGENTS.md).
 
 ## Projektstatus
 
-Das Repository startet mit Aufgabenstellung, Planung und Dokumentationsstruktur. Die Umsetzung beginnt nach Freigabe des Pflichtenhefts. Fortschritt und Abnahmepunkte stehen in der [Roadmap](ROADMAP.md).
+Das Repository enthält Aufgabenstellung, Planung, Dokumentationsstruktur und einen getesteten Prototyp der mathematischen Rechenfunktionen. Die fachliche Waschstraßen-Umsetzung beginnt nach Freigabe des Pflichtenhefts. Fortschritt und Abnahmepunkte stehen in der [Roadmap](ROADMAP.md).
 
 ## Vorgesehene Struktur
 
@@ -32,6 +33,7 @@ Das Repository startet mit Aufgabenstellung, Planung und Dokumentationsstruktur.
 .
 ├── backend/                  # Optionaler Go-Dienst, falls fachlich erforderlich
 ├── docs/
+│   ├── Architektur/          # Mathematisches Modell und UML
 │   ├── Aufgabenstellung/     # Vorgegebene Projektaufgabe und Pflichtenheft
 │   ├── arc42/                # Architekturentscheidungen und arc42-Dokumentation
 │   ├── Benutzerhandbuch/
@@ -53,6 +55,8 @@ Prettier ist als lokale Entwicklungsabhängigkeit installiert und formatiert unt
 npm install
 npm run format       # Unterstützte Dateien formatieren
 npm run format:check # Formatierung prüfen, ohne Dateien zu ändern
+npm run test:math    # Tests der mathematischen Funktionen
+npm run typecheck:math # TypeScript-Prüfung der mathematischen Funktionen
 ```
 
 Die Angular-Anwendung und gegebenenfalls das Go-Backend werden in den jeweiligen Projektordnern eingerichtet. Konkrete Start- und Testbefehle werden ergänzt, sobald die Implementierung und Toolchain festgelegt sind.

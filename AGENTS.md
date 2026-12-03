@@ -32,5 +32,6 @@ Diese Regeln gelten für Änderungen im gesamten Repository. Lies vor einer Änd
 ## Dokumentation und fachliche Anforderungen
 
 - Halte Architekturentscheidungen und relevante Laufzeit- oder Bausteinsichten in [`docs/arc42/`](docs/arc42/README.md) aktuell.
+- Mathematische Herleitungen und Modellgrenzen gehören nach [`docs/Architektur/`](docs/Architektur/README.md). Halte die TypeScript-Funktionen dort testbar und frameworkunabhängig; behandle die Relativitätsmetrik ausschließlich als Analogie, nicht als Betriebslogik.
 - Beachte Fahrzeugannahme mit FIFO und Premium-Vorrang, konfigurierbare Waschprogramme, Stationszustände, taktbasierten Ablauf, Kundenrabatte, störungssichere Verarbeitung, Undo sowie Abrechnung und Statistik.
 - Bei fachlich mehrdeutigem Verhalten dokumentiere Annahmen im Pflichtenheft und sichere die gewählte Semantik durch Tests ab.
